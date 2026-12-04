@@ -1,0 +1,8 @@
+[submodule "b-criatec"]
+	path = b-criatec
+	url = git@github.com:ggkooo/b-criatec.git
+	branch = master
+[submodule "f-criatec"]
+	path = f-criatec
+	url = git@github.com:ggkooo/f-criatec.git
+	branch = master
